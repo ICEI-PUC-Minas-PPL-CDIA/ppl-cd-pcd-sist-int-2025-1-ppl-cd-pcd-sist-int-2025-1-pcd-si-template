@@ -1,9 +1,8 @@
 # Modelos do sistema
 
-* modelo final 1
-* modelo final 2
+* [modelo final 1](/assets/Google%20Colab/DecisionTreeModel.ipynb)
 
-O código pode estar no formato original da ferramenta utilizada. 
-Pode ser um processo do Orange ou um Jupyter Notebook.
+* [modelo final 2](/assets/Google%20Colab/RandomForestModel.ipynb)
+
 
 
